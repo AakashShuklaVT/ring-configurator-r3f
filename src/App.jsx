@@ -1,9 +1,7 @@
 import { Canvas } from "@react-three/fiber";
 import { useEffect, useContext } from "react";
 import ChangeViewButton from "./components/ChangeViewButton";
-import FaqDropdown from "./components/FaqDropdown";
 import NavigationBar from "./components/NavigationBar";
-import PriceSummaryPanel from "./components/PriceSummaryPanel";
 import { RingConfiguratorProvider, RingConfiguratorContext } from "./context/RingConfiguratorContext";
 import Experience from "./experience/Experience";
 
@@ -38,8 +36,6 @@ export default function App() {
           <div className="canvas-overlay-top">
             <div className="canvas-overlay-top__toolbar">
               <ChangeViewButton />
-              <FaqDropdown />
-              <PriceSummaryPanel />
             </div>
           </div>
           <Canvas

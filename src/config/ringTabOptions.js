@@ -51,38 +51,38 @@ export const ShankTabOptions = [
     name: 'STYLE',
     mainOptionsHasText: false,
     options: [
-      { name: 'Plain', img: plain, price: 1500, isSelected: true },
-      { name: 'Cathedral', img: cathedral, price: 2500, isSelected: false },
-      { name: 'Knife Edge', img: knifeEdge, price: 3500, isSelected: false },
-      { name: 'Split', img: split, price: 4500, isSelected: false },
-      { name: 'Twisted', img: twisted, price: 5500, isSelected: false },
-      { name: 'Wide Plain', img: widePlain, price: 6500, isSelected: false },
-      { name: 'Channel', img: channel, price: 7500, isSelected: false },
-      { name: 'Plate Prong', img: plateProng, price: 8500, isSelected: false }
+      { name: 'Plain', img: plain, isSelected: true },
+      { name: 'Cathedral', img: cathedral, isSelected: false },
+      { name: 'Knife Edge', img: knifeEdge, isSelected: false },
+      { name: 'Split', img: split, isSelected: false },
+      { name: 'Twisted', img: twisted, isSelected: false },
+      { name: 'Wide Plain', img: widePlain, isSelected: false },
+      { name: 'Channel', img: channel, isSelected: false },
+      { name: 'Plate Prong', img: plateProng, isSelected: false }
     ],
     subHeadingName: 'MATCHING BAND',
     subOptionsHasText: false,
     subOptions: [
-      { name: 'Plain', img: plain, price: 0, isSelected: true },
-      { name: 'Channel', img: channel, price: 1500, isSelected: false },
-      { name: 'Plate Prong', img: plateProng, price: 2500, isSelected: false }
+      { name: 'Plain', img: plain, isSelected: true },
+      { name: 'Channel', img: channel, isSelected: false },
+      { name: 'Plate Prong', img: plateProng, isSelected: false }
     ]
   },
   {
     name: 'METAL',
     mainOptionsHasText: false,
     options: [
-      { name: 'White Gold', img: whiteGold, price: 500, isSelected: true },
-      { name: 'Yellow Gold', img: yellowGold, price: 500, isSelected: false },
-      { name: 'Rose Gold', img: roseGold, price: 500, isSelected: false },
-      { name: 'Platinum', img: platinum, price: 500, isSelected: false }
+      { name: 'White Gold', img: whiteGold, isSelected: true },
+      { name: 'Yellow Gold', img: yellowGold, isSelected: false },
+      { name: 'Rose Gold', img: roseGold, isSelected: false },
+      { name: 'Platinum', img: platinum, isSelected: false }
     ],
     subHeadingName: 'PURITY',
     subOptionsHasText: true,
     subOptions: [
-      { name: '9K', price: 0, isSelected: true },
-      { name: '14K', price: 800, isSelected: false },
-      { name: '18K', price: 1000, isSelected: false }
+      { name: '9K', isSelected: true },
+      { name: '14K', isSelected: false },
+      { name: '18K', isSelected: false }
     ]
   }
 ]
@@ -98,42 +98,36 @@ export const HeadTabOptions = [
       {
         name: 'Plain',
         img: plain,
-        price: 100,
         isSelected: true,
         allowedStoneShapes: null
       },
       {
         name: 'Bezel',
         img: bezelHead,
-        price: 200,
         isSelected: false,
         allowedStoneShapes: null
       },
       {
         name: 'Hidden Halo',
         img: hiddenHaloHead,
-        price: 300,
         isSelected: false,
         allowedStoneShapes: ['Round']
       },
       {
         name: 'Single Halo',
         img: singleHaloHead,
-        price: 400,
         isSelected: false,
         allowedStoneShapes: ['Round']
       },
       {
         name: 'Double Halo',
         img: doubleHaloHead,
-        price: 500,
         isSelected: false,
         allowedStoneShapes: ['Round']
       },
       {
         name: 'Three Stone',
         img: threeStoneHead,
-        price: 600,
         isSelected: false,
         allowedStoneShapes: ['Oval', 'Round', 'Princess']
       }
@@ -142,9 +136,9 @@ export const HeadTabOptions = [
   {
     name: 'BI-METAL',
     options: [
-      { name: 'White Gold', img: whiteGold, price: 0, isSelected: true },
-      { name: 'Yellow Gold', img: yellowGold, price: 0, isSelected: false },
-      { name: 'Rose Gold', img: roseGold, price: 0, isSelected: false }
+      { name: 'White Gold', img: whiteGold, isSelected: true },
+      { name: 'Yellow Gold', img: yellowGold, isSelected: false },
+      { name: 'Rose Gold', img: roseGold, isSelected: false }
     ],
     hasToggleSwitch: { value: false }
   }
@@ -154,16 +148,16 @@ export const StoneTabOptions = [
   {
     name: 'SHAPE',
     options: [
-      { name: 'Round', img: roundStone, price: 0, isSelected: true },
-      { name: 'Princess', img: princessStone, price: 0, isSelected: false },
-      { name: 'Cushion', img: cushionStone, price: 0, isSelected: false },
-      { name: 'Oval', img: ovalStone, price: 0, isSelected: false },
-      { name: 'Radiant', img: radiantStone, price: 0, isSelected: false },
-      { name: 'Pear', img: pearStone, price: 0, isSelected: false },
-      { name: 'Emerald', img: emeraldStone, price: 0, isSelected: false },
-      { name: 'Marquise', img: marquiseStone, price: 0, isSelected: false },
-      { name: 'Heart', img: heartStone, price: 0, isSelected: false },
-      { name: 'Asscher', img: asscherStone, price: 0, isSelected: false }
+      { name: 'Round', img: roundStone, isSelected: true },
+      { name: 'Princess', img: princessStone, isSelected: false },
+      { name: 'Cushion', img: cushionStone, isSelected: false },
+      { name: 'Oval', img: ovalStone, isSelected: false },
+      { name: 'Radiant', img: radiantStone, isSelected: false },
+      { name: 'Pear', img: pearStone, isSelected: false },
+      { name: 'Emerald', img: emeraldStone, isSelected: false },
+      { name: 'Marquise', img: marquiseStone, isSelected: false },
+      { name: 'Heart', img: heartStone, isSelected: false },
+      { name: 'Asscher', img: asscherStone, isSelected: false }
     ]
   },
   {
@@ -172,8 +166,7 @@ export const StoneTabOptions = [
       min: 0.25,
       max: 5,
       step: 0.25,
-      value: 0.5,
-      minPrice: 655
+      value: 0.5
     }
   },
   {
@@ -213,7 +206,7 @@ export const StoneTabOptions = [
   }
 ]
 
-/** Default center-stone carat — keeps slider, context, and pricing aligned with CARAT.sliderOptions. */
+/** Default center-stone carat — keeps slider and context aligned with CARAT.sliderOptions. */
 export function getDefaultStoneCaratWeight () {
   const caratGroup = StoneTabOptions.find(g => g.name === 'CARAT')
   const opts = caratGroup?.sliderOptions

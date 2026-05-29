@@ -199,7 +199,7 @@ function StonePropertySelector({
         <h4 className="property-main-heading">
           {content.name}{" "}
           <span className="selected-property-option">
-            {displayMain ? `${displayMain.name} (+ ₹${displayMain.price})` : ""}
+            {displayMain ? displayMain.name : ""}
           </span>
         </h4>
 

@@ -36,7 +36,7 @@ export function RingConfiguratorProvider({ children }) {
     useState("Colorless");
   const [selectedStoneMaterialVariant, setSelectedStoneMaterialVariant] =
     useState("");
-  /** Center stone carat from Stone tab slider (for summary / pricing hooks). */
+  /** Center stone carat from Stone tab slider. */
   const [selectedStoneCaratWeight, setSelectedStoneCaratWeight] = useState(
     getDefaultStoneCaratWeight,
   );

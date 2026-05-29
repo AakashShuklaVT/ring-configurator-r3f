@@ -85,7 +85,7 @@ function ShankPropertySelector({
         <h4 className="property-main-heading">
           {content.name}{" "}
           <span className="selected-property-option">
-            {displayMain ? `${displayMain.name} (+ ₹${displayMain.price})` : ""}
+            {displayMain ? displayMain.name : ""}
           </span>
         </h4>
 
@@ -133,10 +133,7 @@ function ShankPropertySelector({
                 <span className="property-heading-title">
                   {content.subHeadingName}{" "}
                   <span className="selected-property-option">
-                    {displayedSubOption?.name}{" "}
-                    {displayedSubOption?.price
-                      ? "(+ ₹" + displayedSubOption?.price + ")"
-                      : ""}
+                    {displayedSubOption?.name}
                   </span>
                 </span>
                 {showMatchingBandToggle ? (

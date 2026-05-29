@@ -59,11 +59,7 @@ function HeadPropertySelector({
           <span className="property-heading-title">
             {content.name}{" "}
             <span className="selected-property-option">
-              {displayMain
-                ? content.hasToggleSwitch
-                  ? displayMain.name
-                  : `${displayMain.name} (+ ₹${displayMain.price})`
-                : ""}
+              {displayMain ? displayMain.name : ""}
             </span>
           </span>
           {content.hasToggleSwitch && toggleSwitch ? (
