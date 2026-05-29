@@ -1,5 +1,5 @@
 import { Canvas } from "@react-three/fiber";
-import { useEffect, useContext } from "react";
+import { useEffect, useContext, Suspense } from "react";
 import ChangeViewButton from "./components/ChangeViewButton";
 import NavigationBar from "./components/NavigationBar";
 import { RingConfiguratorProvider, RingConfiguratorContext } from "./context/RingConfiguratorContext";
@@ -32,7 +32,7 @@ export default function App() {
   return (
     <RingConfiguratorProvider>
       <div className="app-shell">
-        <div className="app-shell__canvas-column">
+        <div className="app-shell__canvas-column" style={{ backgroundColor: "#ffffff" }}>
           <div className="canvas-overlay-top">
             <div className="canvas-overlay-top__toolbar">
               <ChangeViewButton />
@@ -42,10 +42,12 @@ export default function App() {
             className="canvas-container"
             camera={{ position: [0, 0, 30], fov: 30 }}
             shadows
-            scene={{ background: "#f8f8f8", backgroundIntensity: 1 }}
+            gl={{ antialias: true }}
+            scene={{ background: "#ffffff" }}
           >
-            {/* We use the Bridge to ensure Experience has access to the ring state */}
-            <SceneWithBridge />
+            <Suspense fallback={null}>
+              <SceneWithBridge />
+            </Suspense>
           </Canvas>
         </div>
         <NavigationBar />

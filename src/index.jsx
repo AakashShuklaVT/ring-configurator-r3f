@@ -1,5 +1,6 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
+import * as THREE from "three";
 import "./style.css";
 import App from "./App";
 
@@ -22,10 +23,38 @@ function dismissInitialLoader() {
   const el = document.getElementById("initial-loader");
   if (!el) return;
   el.classList.add("initial-loader--hidden");
-  setTimeout(() => el.remove(), 600);
+  setTimeout(() => el.remove(), 800);
 }
 
-// 1. Mount the React Application
+// 1. REAL ASSET LOADING PROGRESS
+// We hook into Three.js DefaultLoadingManager to see actual GLB/HDR progress.
+let assetsLoaded = false;
+let minTimeElapsed = false;
+
+THREE.DefaultLoadingManager.onProgress = (url, itemsLoaded, itemsTotal) => {
+  const progress = (itemsLoaded / itemsTotal) * 100;
+  setLoaderPercent(progress);
+};
+
+THREE.DefaultLoadingManager.onLoad = () => {
+  assetsLoaded = true;
+  checkFinished();
+};
+
+// 2. Minimum display time (1.5s) to prevent "flicker" on fast connections
+setTimeout(() => {
+  minTimeElapsed = true;
+  checkFinished();
+}, 1500);
+
+function checkFinished() {
+  if (assetsLoaded && minTimeElapsed) {
+    setLoaderPercent(100);
+    dismissInitialLoader();
+  }
+}
+
+// 3. Mount the React Application
 const rootEl = document.getElementById("root");
 const root = ReactDOM.createRoot(rootEl);
 
@@ -34,17 +63,3 @@ root.render(
     <App />
   </React.StrictMode>,
 );
-
-// 2. Simple Loading Animation
-// In a real 3D app, assets load in the background. 
-// We fake a smooth progress bar for the user experience.
-let progress = 0;
-const interval = setInterval(() => {
-  progress += Math.random() * 10;
-  if (progress >= 100) {
-    progress = 100;
-    clearInterval(interval);
-    dismissInitialLoader();
-  }
-  setLoaderPercent(progress);
-}, 150);

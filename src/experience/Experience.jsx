@@ -44,7 +44,7 @@ const materialProperties = {
 };
 
 export default function Experience() {
-  const GROUND_COLOR = "#f8f8f8";
+  const GROUND_COLOR = "#ffffff";
   const {
     selectedShankStyle,
     selectedMatchingBandStyle,

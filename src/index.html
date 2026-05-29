@@ -21,7 +21,7 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        background-color: #a3a3a3;
+        background-color: #ffffff;
       }
     </style>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -44,18 +44,12 @@
       aria-valuenow="0"
       aria-valuetext="Loading 0%"
     >
-      <div class="diamondCon">
-        <ul class="initial-loader__diamond">
-          <li></li>
-          <li></li>
-          <li></li>
-          <li></li>
-          <li></li>
-          <li></li>
-          <li></li>
-        </ul>
+      <div class="ring-loader-container">
+        <div class="ring-loader">
+          <div class="ring-loader__gem"></div>
+        </div>
         <div class="initial-loader__text">
-          Loading…
+          Crafting your ring…
           <span id="initial-loader-percent">0%</span>
         </div>
       </div>
